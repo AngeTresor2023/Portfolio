@@ -107,7 +107,7 @@ export const content: Record<Lang, Content> = {
       location: "Rouyn-Noranda, Québec, Canada",
       tagTop: "Agréé AMF",
       tagBottom: "Full-stack",
-      statBadge: "4 · projets menés de bout en bout",
+      statBadge: "5 · projets menés de bout en bout",
     },
     about: {
       heading: "Profil",
@@ -216,6 +216,22 @@ export const content: Record<Lang, Content> = {
         preview: "/previews/kolo-home.jpg",
       },
       {
+        name: "Le Prof",
+        tagline: "Plateforme d'apprentissage d'un métier, à son niveau, avec un professeur IA",
+        description:
+          "Un test de niveau adaptatif mesure ce que l'apprenant sait déjà, puis Le Prof génère un programme daté : leçons avec vidéos intégrées, quiz corrigés avec leur source, pense-bêtes PDF, Pomodoro et révision espacée. L'IA propose, le code décide : chaque sortie de modèle est validée par un schéma avant d'être enregistrée, et aucune source n'est inventée.",
+        stack: ["Next.js 16", "React 19", "TypeScript strict", "Supabase auto-hébergé", "Stripe", "Zod", "Vitest"],
+        facts: [
+          "Test de niveau adaptatif (15 questions au plus) et programme daté selon le temps disponible",
+          "Sorties d'IA validées par des schémas Zod ; chaque question de quiz cite sa source vérifiable",
+          "Paiement par carte (Stripe) partout et mobile money en Afrique centrale, montant vérifié côté serveur",
+          "Plus de 540 tests automatisés, chacun rattaché à un critère du cahier des charges ; interface FR / EN",
+        ],
+        status: "En production",
+        href: "https://leprof.ca",
+        preview: "/previews/leprof.jpg",
+      },
+      {
         name: "Shamba",
         tagline: "Application agricole tout-en-un pour l'Afrique subsaharienne",
         description:
@@ -304,7 +320,7 @@ export const content: Record<Lang, Content> = {
       location: "Rouyn-Noranda, Québec, Canada",
       tagTop: "AMF licensed",
       tagBottom: "Full-stack",
-      statBadge: "4 · projects taken end to end",
+      statBadge: "5 · projects taken end to end",
     },
     about: {
       heading: "Profile",
@@ -410,6 +426,22 @@ export const content: Record<Lang, Content> = {
         status: "In production",
         href: "https://koloafrique.com",
         preview: "/previews/kolo-home.jpg",
+      },
+      {
+        name: "Le Prof",
+        tagline: "Platform to learn a trade at your own level, with an AI teacher",
+        description:
+          "An adaptive placement test measures what the learner already knows, then Le Prof generates a dated programme: lessons with embedded videos, quizzes corrected with their source, PDF cheat sheets, Pomodoro and spaced review. The AI proposes, the code decides: every model output is validated against a schema before it is stored, and no source is ever invented.",
+        stack: ["Next.js 16", "React 19", "Strict TypeScript", "Self-hosted Supabase", "Stripe", "Zod", "Vitest"],
+        facts: [
+          "Adaptive placement test (15 questions at most) and a programme dated to the learner's available time",
+          "AI outputs validated with Zod schemas; every quiz question cites a verifiable source",
+          "Card payments (Stripe) everywhere and mobile money in Central Africa, amount verified server-side",
+          "Over 540 automated tests, each tied to a criterion of the spec; FR / EN interface",
+        ],
+        status: "In production",
+        href: "https://leprof.ca",
+        preview: "/previews/leprof.jpg",
       },
       {
         name: "Shamba",
